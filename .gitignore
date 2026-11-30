@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+photo-organizer/client_secret*.json
+photo-organizer/token.json

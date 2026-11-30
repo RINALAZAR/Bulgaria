@@ -1,0 +1,8 @@
+Pillow>=10
+reverse_geocode>=1.6    # שמות מקומות לטיולים, אופליין
+pillow-heif>=0.16       # תמונות HEIC מאייפון
+requests>=2.31
+# אופציונלי — זיהוי פנים מקומי (--faces):
+# face_recognition numpy
+# אופציונלי — העלאה חזרה ל-Google Photos:
+# google-auth google-auth-oauthlib
